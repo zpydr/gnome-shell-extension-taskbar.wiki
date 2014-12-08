@@ -1,1 +1,1 @@
-Welcome to the gnome-shell-extension-taskbar wiki!
+Welcome to the GNOME Shell Extension TaskBar wiki!
