@@ -12,6 +12,7 @@ _Terminal_:
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4376"`    
 
 Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
+_Terminal_:    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
     
 Restart GNOME Shell (Alt-F2 + r).    
