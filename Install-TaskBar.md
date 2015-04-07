@@ -1,4 +1,4 @@
-### Installing on the GNOME Shell Extensions website    
+### Installing on the GNOME Shell Extensions website (Version 41)    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
 ##### Uninstall:    
@@ -6,7 +6,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
     
 ***    
     
-### Alternative installation from the GNOME Shell Extensions website    
+### Alternative installation from the GNOME Shell Extensions website (Version 42)    
 Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820) or [https://extensions.gnome.org/review/download/4820.shell-extension.zip](https://extensions.gnome.org/review/download/4820.shell-extension.zip)   
 _Terminal_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820"`    
@@ -27,7 +27,7 @@ Restart GNOME Shell (Alt-F2 + r).
     
 ***    
     
-### Installing from the GitHub website    
+### Installing from the GitHub website (Version 42 + new commits)   
 Download the TaskBar zip file from [https://github.com/zpydr/gnome-shell-extension-taskbar/archive/master.zip](https://github.com/zpydr/gnome-shell-extension-taskbar/archive/master.zip)   
 _Terminal_:    
 `wget -O /tmp/taskbar.zip "https://github.com/zpydr/gnome-shell-extension-taskbar/archive/master.zip"`    
