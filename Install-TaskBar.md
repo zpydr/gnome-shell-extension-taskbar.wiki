@@ -15,8 +15,9 @@ Extract the zip file to the new folder TaskBar@zpydr in the extensions directory
 _Terminal_:    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
     
-Restart GNOME Shell (Alt-F2 + r).    
-Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (_[Arch](https://www.archlinux.org/packages/extra/any/gnome-tweak-tool/) [Debian](https://packages.debian.org/wheezy/gnome-tweak-tool) [Fedora](https://apps.fedoraproject.org/packages/gnome-tweak-tool/) [Mageia](http://mageia.madb.org/package/show/name/gnome-tweak-tool) [Mint](http://community.linuxmint.com/software/view/gnome-tweak-tool) [openSUSE](http://software.opensuse.org/package/gnome-tweak-tool) [Ubuntu](https://apps.ubuntu.com/cat/applications/unity-tweak-tool/)_).    
+Restart GNOME Shell (Alt-F2 + r).  
+  
+Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings).    
     
 ##### Uninstall:    
 _Terminal_:    
