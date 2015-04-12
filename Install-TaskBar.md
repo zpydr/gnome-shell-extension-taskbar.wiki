@@ -24,9 +24,9 @@ _or via Terminal_:
 4. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings)    
 _or via Terminal_:    
 _List the enabled extensions:_    
-`gsettings **get** org.gnome.shell enabled-extensions`    
+`gsettings get org.gnome.shell enabled-extensions`    
 _Add TaskBar to the list (Example):_    
-`gsettings **set** org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+`gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
 ##### Uninstall:    
 _Terminal_:    
