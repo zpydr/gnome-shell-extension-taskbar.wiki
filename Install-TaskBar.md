@@ -1,4 +1,4 @@
-### Installing on the GNOME Shell Extensions website (Version 42)    
+### Installing on the GNOME Shell Extensions website (Version 43)    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
 ##### Uninstall:    
@@ -14,14 +14,18 @@ _Terminal_:
 Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
+or for systemwide use    
+`unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-Restart GNOME Shell (Alt-F2 + r).  
+Restart GNOME Shell (Alt-F2 + r).    
   
 Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings).    
     
 ##### Uninstall:    
 _Terminal_:    
 `rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
+or systemwide   
+`rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
 Restart GNOME Shell (Alt-F2 + r).    
     
