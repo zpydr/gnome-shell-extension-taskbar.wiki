@@ -14,7 +14,7 @@ _Terminal_:
 2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
-_or for systemwide use:_    
+_or for systemwide use_:    
 `unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
 3. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
@@ -23,15 +23,15 @@ _or via Terminal_:
     
 4. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings)    
 _or via Terminal_:    
-_List the enabled extensions:_    
+_List the enabled extensions_:    
 `gsettings get org.gnome.shell enabled-extensions`    
-_Add TaskBar to the list (Example):_    
+_Add TaskBar to the list (Example)_:    
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
 ##### Uninstall:    
 _Terminal_:    
 `rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
-_or systemwide:_   
+_or systemwide_:   
 `rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
 Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
