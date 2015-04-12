@@ -17,7 +17,7 @@ _Terminal_:
 or for systemwide use    
 `unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-Restart GNOME Shell (Alt-F2 + r).    
+Restart GNOME Shell [Alt]-[F2]+[r] or in Terminal: `gnome-shell --replace &`    
   
 Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings).    
     
@@ -27,7 +27,7 @@ _Terminal_:
 or systemwide   
 `rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-Restart GNOME Shell (Alt-F2 + r).    
+Restart GNOME Shell [Alt]-[F2]+[r] or in Terminal: `gnome-shell --replace &`    
     
 ***    
     
