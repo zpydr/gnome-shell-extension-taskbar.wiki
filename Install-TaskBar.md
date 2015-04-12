@@ -7,25 +7,21 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### Alternative installation from the GNOME Shell Extensions website (Version 43)    
-1)    
-Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
+1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
 _Terminal_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
 
-2)    
-Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
+2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
 or for systemwide use    
 `unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-3)    
-Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+3. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 Terminal:    
 `gnome-shell --replace &`    
     
-4)    
-Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings).    
+4. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings).    
     
 ##### Uninstall:    
 _Terminal_:    
