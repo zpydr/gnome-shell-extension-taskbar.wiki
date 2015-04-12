@@ -1,3 +1,4 @@
+[blub](#Alternative)
 ### Installing on the GNOME Shell Extensions website (Version 43)    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
