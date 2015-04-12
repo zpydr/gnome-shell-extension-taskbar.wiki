@@ -17,7 +17,7 @@ _Terminal_:
 or for systemwide use    
 `unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-Restart GNOME Shell [ Alt ]-[ F2 ] + [ r ]
+Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 Terminal:    
 `gnome-shell --replace &`    
   
@@ -29,7 +29,7 @@ _Terminal_:
 or systemwide   
 `rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
     
-Restart GNOME Shell [ Alt ]-[ F2 ] + [ r ]
+Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 Terminal:    
 `gnome-shell --replace &`    
     
