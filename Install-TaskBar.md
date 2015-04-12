@@ -6,10 +6,10 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
     
 ***    
     
-### Alternative installation from the GNOME Shell Extensions website (Version 42)    
-Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820) or [https://extensions.gnome.org/review/download/4820.shell-extension.zip](https://extensions.gnome.org/review/download/4820.shell-extension.zip)   
+### Alternative installation from the GNOME Shell Extensions website (Version 43)    
+Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
 _Terminal_:    
-`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4820"`    
+`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
 
 Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
