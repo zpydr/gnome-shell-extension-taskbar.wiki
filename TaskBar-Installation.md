@@ -2,6 +2,7 @@
 [GNOME Shell Extensions Website Alternative (Version 43)](#gnome-shell-extensions-website-alternative-version-43)    
 [GitHub Repository (Version 43 + New commits)](#github-repository-version-43--new-commits)    
 [Arch Linux User Repository (AUR) (Version 43 + New commits)](#arch-linux-user-repository-aur-version-43--new-commits)    
+[Debian / Ubuntu Launchpad PPA Repository (Version 43 + New commits)](#debian--ubuntu-launchpad-ppa-repository-version-43--new-commits)    
     
 ***    
     
