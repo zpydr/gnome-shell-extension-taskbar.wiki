@@ -1,8 +1,8 @@
-[GNOME Shell Extensions Website](#gnome-shell-extensions-website-version-43)    
-[GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative-version-43)    
-[GitHub Repository](#github-repository-version-43--new-commits)    
-[Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur-version-43--new-commits)    
-[Debian / Ubuntu Launchpad PPA Repository](#debian--ubuntu-launchpad-ppa-repository-version-43--new-commits)    
+[GNOME Shell Extensions Website](#gnome-shell-extensions-website)    
+[GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative)    
+[GitHub Repository](#github-repository)    
+[Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur)    
+[Debian / Ubuntu Launchpad PPA Repository](#debian--ubuntu-launchpad-ppa-repository)    
     
 ***    
     
