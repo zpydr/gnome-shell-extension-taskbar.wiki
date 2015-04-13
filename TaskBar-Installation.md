@@ -82,11 +82,33 @@ _or via Terminal_:
     
 ***    
     
-### Arch Linux User Repository (Version 43 + New commits)    
-1. Download TaskBar from the AUR:    
+### Arch Linux User Repository (AUR) (Version 43 + New commits)    
+1. Download and install TaskBar from the AUR:    
 _Terminal_:    
-`wget -O /tmp/taskbar.tar.gz "https://aur.archlinux.org/packages/gn/gnome-shell-extension-taskbar/gnome-shell-extension-taskbar.tar.gz"`    
+`mkdir "$HOME/builds"`    
+`wget -O "$HOME/builds/taskbar.tar.gz" "https://aur.archlinux.org/packages/gn/gnome-shell-extension-taskbar/gnome-shell-extension-taskbar.tar.gz"`    
+`tar -C "$HOME/builds" -xvf "$HOME/builds/taskbar.tar.gz"`    
+`cd "$HOME/builds/gnome-shell-extension-taskbar" && makepkg -s`    
+`pacman -U gnome-shell-extension-taskbar-334.bb32537-1-any.pkg.tar.xz`    
     
-2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
-_Terminal_:    
-`tar -xvf /tmp/TaskBar@zpydr.tar.gz`    
+2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings)    
+_or via Terminal_:    
+_List the enabled extensions_:    
+`gsettings get org.gnome.shell enabled-extensions`    
+_Add TaskBar to the list (Example)_:    
+`gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+    
+##### Uninstall:    
+_Terminal_:       
+`rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
+    
+Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+***    
+    
