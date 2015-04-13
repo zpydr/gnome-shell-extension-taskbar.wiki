@@ -89,7 +89,8 @@ _Terminal_:
 `wget -O "$HOME/builds/taskbar.tar.gz" "https://aur.archlinux.org/packages/gn/gnome-shell-extension-taskbar/gnome-shell-extension-taskbar.tar.gz"`    
 `tar -C "$HOME/builds" -xvf "$HOME/builds/taskbar.tar.gz"`    
 `cd "$HOME/builds/gnome-shell-extension-taskbar" && makepkg -s`    
-`pacman -U gnome-shell-extension-taskbar-334.bb32537-1-any.pkg.tar.xz`    
+`pacman -U gnome-shell-extension-taskbar-*-any.pkg.tar.xz`    
+`rm "$HOME/builds/taskbar.tar.gz"`
     
 2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 _or via Terminal_:    
@@ -104,7 +105,8 @@ _Add TaskBar to the list (Example)_:
     
 ##### Uninstall:    
 _Terminal_:       
-`rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
+`pacman -Rs gnome-shell-extension-taskbar`    
+`rm -rf "$HOME/builds/gnome-shell-extension-taskbar"`    
     
 Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 _or via Terminal_:    
