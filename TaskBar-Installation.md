@@ -1,13 +1,13 @@
-[GNOME Shell Extensions Website (Version 43)](#gnome-shell-extensions-website-version-43)    
-[GNOME Shell Extensions Website Alternative (Version 43)](#gnome-shell-extensions-website-alternative-version-43)    
-[GitHub Repository (Version 43 + New commits)](#github-repository-version-43--new-commits)    
-[Arch Linux User Repository (AUR) (Version 43 + New commits)](#arch-linux-user-repository-aur-version-43--new-commits)    
-[Debian / Ubuntu Launchpad PPA Repository (Version 43 + New commits)](#debian--ubuntu-launchpad-ppa-repository-version-43--new-commits)    
+[GNOME Shell Extensions Website](#gnome-shell-extensions-website-version-43)    
+[GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative-version-43)    
+[GitHub Repository](#github-repository-version-43--new-commits)    
+[Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur-version-43--new-commits)    
+[Debian / Ubuntu Launchpad PPA Repository](#debian--ubuntu-launchpad-ppa-repository-version-43--new-commits)    
     
 ***    
     
 ### GNOME Shell Extensions Website    
-(Version 43)    
+##### Version 43    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
 ##### Uninstall:    
@@ -15,7 +15,8 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
     
 ***    
     
-### GNOME Shell Extensions Website Alternative (Version 43)    
+### GNOME Shell Extensions Website Alternative    
+##### Version 43    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
 _Terminal_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
@@ -49,7 +50,8 @@ _or via Terminal_:
     
 ***    
     
-### GitHub Repository (Version 43 + New commits)    
+### GitHub Repository    
+##### Version 43 + New commits    
 1. _Clone the repository once_:    
 _Terminal_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
@@ -85,7 +87,8 @@ _or via Terminal_:
     
 ***    
     
-### Arch Linux User Repository (AUR) (Version 43 + New commits)    
+### Arch Linux User Repository (AUR)    
+##### Version 43 + New commits    
 1. Download and install TaskBar from the AUR:    
 _Terminal_:    
 `mkdir "$HOME/builds"`    
@@ -117,7 +120,8 @@ _or via Terminal_:
     
 ***    
     
-### Debian / Ubuntu Launchpad PPA Repository (Version 43 + New commits)    
+### Debian / Ubuntu Launchpad PPA Repository    
+##### Version 43 + New commits    
 1. Add the repository:    
 _Terminal_:    
 `add-apt-repository ppa:zpydr/gnome-shell-extension-taskbar`    
