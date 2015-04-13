@@ -1,6 +1,8 @@
 [Installing on the GNOME Shell Extensions website (Version 43)](#installing-on-the-gnome-shell-extensions-website-version-43)    
 [Alternative installation from the GNOME Shell Extensions website (Version 43)](#alternative-installation-from-the-gnome-shell-extensions-website-version-43)    
     
+***    
+    
 ### Installing on the GNOME Shell Extensions website (Version 43)    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
@@ -31,6 +33,42 @@ _List the enabled extensions_:
 _Add TaskBar to the list (Example)_:    
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
+##### Uninstall:    
+_Terminal_:    
+`rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
+_or systemwide_:   
+`rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
+    
+Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+***    
+    
+### Clone and update from the GitHub repository using git (Version 43 + New commits)    
+1. _Clone the repository once_:    
+_Terminal_:    
+`git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
+_or for systemwide use_:    
+`git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git /usr/share/gnome-shell/extensions/TaskBar@zpydr`    
+    
+2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings)    
+_or via Terminal_:    
+_List the enabled extensions_:    
+`gsettings get org.gnome.shell enabled-extensions`    
+_Add TaskBar to the list (Example)_:    
+`gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+    
+Update with:    
+_Terminal_:    
+`git --git-dir="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/.git" --work-tree="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr" pull`    
+_or systemwide_:    
+`git --git-dir=/usr/share/gnome-shell/extensions/TaskBar@zpydr/.git --work-tree=/usr/share/gnome-shell/extensions/TaskBar@zpydr pull`    
+
 ##### Uninstall:    
 _Terminal_:    
 `rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
