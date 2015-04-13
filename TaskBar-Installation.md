@@ -1,9 +1,10 @@
-[Installing on the GNOME Shell Extensions website (Version 43)](#installing-on-the-gnome-shell-extensions-website-version-43)    
-[Alternative installation from the GNOME Shell Extensions website (Version 43)](#alternative-installation-from-the-gnome-shell-extensions-website-version-43)    
+[GNOME Shell Extensions Website (Version 43)](#gnome-shell-extensions-website-version-43)    
+[GNOME Shell Extensions Website Alternative (Version 43)](#gnome-shell-extensions-website-alternative-version-43)    
+[GitHub Repository (Version 43 + New commits)](#github-repository-version-43--new-commits)    
     
 ***    
     
-### Installing on the GNOME Shell Extensions website (Version 43)    
+### GNOME Shell Extensions Website (Version 43)    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
 ##### Uninstall:    
@@ -11,7 +12,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
     
 ***    
     
-### Alternative installation from the GNOME Shell Extensions website (Version 43)    
+### GNOME Shell Extensions Website Alternative (Version 43)    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
 _Terminal_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
@@ -45,7 +46,7 @@ _or via Terminal_:
     
 ***    
     
-### Clone and update from the GitHub repository using git (Version 43 + New commits)    
+### GitHub Repository (Version 43 + New commits)    
 1. _Clone the repository once_:    
 _Terminal_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr"`    
@@ -63,7 +64,7 @@ _List the enabled extensions_:
 _Add TaskBar to the list (Example)_:    
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
-Update with:    
+##### Update:    
 _Terminal_:    
 `git --git-dir="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/.git" --work-tree="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr" pull`    
 _or systemwide_:    
@@ -81,3 +82,11 @@ _or via Terminal_:
     
 ***    
     
+### Arch Linux User Repository (Version 43 + New commits)    
+1. Download TaskBar from the AUR:    
+_Terminal_:    
+`wget -O /tmp/taskbar.tar.gz "https://aur.archlinux.org/packages/gn/gnome-shell-extension-taskbar/gnome-shell-extension-taskbar.tar.gz"`    
+    
+2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
+_Terminal_:    
+`tar -xvf /tmp/TaskBar@zpydr.tar.gz`    
