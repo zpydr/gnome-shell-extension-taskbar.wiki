@@ -128,8 +128,8 @@ In deb and deb-src: Replace "trusty" with the debian release code name: wheezy
 Save and exit    
     
 3. Update the sources list and install:    
-`sudo apt-get update`    
-`sudo apt-get install gnome-shell-extension-taskbar`    
+`apt-get update`    
+`apt-get install gnome-shell-extension-taskbar`    
     
 4. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 _or via Terminal_:    
@@ -146,7 +146,7 @@ _Add TaskBar to the list (Example)_:
 _Terminal_:    
 `apt-get remove gnome-shell-extension-taskbar`    
 `add-apt-repository --remove ppa:zpydr/gnome-shell-extension-taskbar`    
-`sudo apt-get update`    
+`apt-get update`    
     
 Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
 _or via Terminal_:    
