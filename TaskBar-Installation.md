@@ -115,3 +115,42 @@ _or via Terminal_:
     
 ***    
     
+### Debian / Ubuntu Launchpad PPA Repository (Version 43 + New commits)    
+1. Add the repository:    
+_Terminal_:    
+`add-apt-repository ppa:zpydr/gnome-shell-extension-taskbar`    
+    
+2. For Debian only:    
+Edit the source list file (Example: Debian Wheezy):    
+_Terminal_:    
+`gedit /etc/apt/sources.list.d/zpydr-gnome-shell-extension-taskbar-wheezy.list`    
+In deb and deb-src: Replace "trusty" with the debian release code name: wheezy    
+Save and exit    
+    
+3. Update the sources list and install:    
+`sudo apt-get update`    
+`sudo apt-get install gnome-shell-extension-taskbar`    
+    
+4. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+5. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool) (Advanced Settings)    
+_or via Terminal_:    
+_List the enabled extensions_:    
+`gsettings get org.gnome.shell enabled-extensions`    
+_Add TaskBar to the list (Example)_:    
+`gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+    
+##### Uninstall:    
+_Terminal_:    
+`apt-get remove gnome-shell-extension-taskbar`    
+`add-apt-repository --remove ppa:zpydr/gnome-shell-extension-taskbar`    
+`sudo apt-get update`    
+    
+Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
+_or via Terminal_:    
+`gnome-shell --replace &`    
+    
+***    
+    
