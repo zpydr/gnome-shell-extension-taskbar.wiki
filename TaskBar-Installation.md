@@ -121,7 +121,10 @@ _or via Terminal_:
 ***    
     
 ### Debian / Ubuntu Launchpad PPA Repository    
-##### Version 43 + New commits    
+##### Version 43 + New commits
+0. for debian jessy:
+`apt-get install software-properties-common`
+
 1. Add the repository:    
 _Terminal_:    
 `add-apt-repository ppa:zpydr/gnome-shell-extension-taskbar`    
