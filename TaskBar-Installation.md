@@ -1,3 +1,5 @@
+### Install TaskBar     
+     
 [GNOME Shell Extensions Website](#gnome-shell-extensions-website)    
 [GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative)    
 [GitHub Repository](#github-repository)    
@@ -13,6 +15,7 @@ Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.g
 ##### Uninstall:    
 Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/) to see your installed extensions. Click the red uninstall (X) button next to TaskBar.    
     
+[Top](#install-taskbar)    
 ***    
     
 ### GNOME Shell Extensions Website Alternative    
@@ -50,6 +53,7 @@ Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]
 _or via Terminal_:    
 `gnome-shell --replace &`    
     
+[Top](#install-taskbar)    
 ***    
     
 ### GitHub Repository    
@@ -87,6 +91,7 @@ Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]
 _or via Terminal_:    
 `gnome-shell --replace &`    
     
+[Top](#install-taskbar)    
 ***    
     
 ### Arch Linux User Repository (AUR)    
@@ -124,6 +129,7 @@ Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]
 _or via Terminal_:    
 `gnome-shell --replace &`    
     
+[Top](#install-taskbar)    
 ***    
     
 ### Debian / Ubuntu Launchpad PPA Repository    
@@ -169,5 +175,6 @@ Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]
 _or via Terminal_:    
 `gnome-shell --replace &`    
     
+[Top](#install-taskbar)    
 ***    
     
