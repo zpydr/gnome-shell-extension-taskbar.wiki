@@ -103,7 +103,7 @@ or download and install TaskBar from the AUR:
 _Terminal_:    
 `git clone https://aur.archlinux.org/gnome-shell-extension-taskbar.git "$HOME/builds/gnome-shell-extension-taskbar/"`     
 `cd "$HOME/builds/gnome-shell-extension-taskbar/" && makepkg -s`    
-`pacman -U gnome-shell-extension-taskbar-*-any.pkg.tar.xz`    
+`sudo pacman -U gnome-shell-extension-taskbar-*-any.pkg.tar.xz`    
 `rm "$HOME/builds/taskbar.tar.gz"`
     
 2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
