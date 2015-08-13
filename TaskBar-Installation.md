@@ -21,7 +21,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ### [GNOME Shell Extensions Website Alternative] (https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Version 43    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip).   
-_Terminal_:    
+_[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
 
 2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
@@ -59,7 +59,7 @@ _or via Terminal_:
 ### [GitHub Repository] (https://github.com/zpydr/gnome-shell-extension-taskbar/)    
 ##### Version 43 + New commits    
 1. Clone the repository once with [git] (https://help.github.com/articles/fork-a-repo/).    
-_Terminal_:    
+_[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
 _Or for systemwide use_:    
 `sudo git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
@@ -144,7 +144,7 @@ _Terminal_:
 `sudo apt-get install software-properties-common`    
 
 1. Add the repository.    
-_Terminal_:    
+_[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `sudo add-apt-repository ppa:zpydr/gnome-shell-extension-taskbar`    
 
 2. Debian: Edit the sources list file (Example: Debian Wheezy).    
