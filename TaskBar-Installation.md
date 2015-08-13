@@ -8,7 +8,7 @@
     
 ***    
     
-### GNOME Shell Extensions Website    
+### [GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Version 43    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
@@ -18,7 +18,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 [Top](#install-taskbar)    
 ***    
     
-### GNOME Shell Extensions Website Alternative    
+### [GNOME Shell Extensions Website Alternative] (https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Version 43    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip)   
 _Terminal_:    
@@ -56,7 +56,7 @@ _or via Terminal_:
 [Top](#install-taskbar)    
 ***    
     
-### GitHub Repository    
+### [GitHub Repository] (https://github.com/zpydr/gnome-shell-extension-taskbar)    
 ##### Version 43 + New commits    
 1. _Clone the repository once_:    
 _Terminal_:    
@@ -94,12 +94,12 @@ _or via Terminal_:
 [Top](#install-taskbar)    
 ***    
     
-### Arch Linux User Repository (AUR)    
+### [Arch Linux User Repository (AUR)] (https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
 ##### Version 43 + New commits    
-1. Either use yaourt    
+1. Either use [yaourt] (https://wiki.archlinux.org/index.php/Yaourt)     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
-or clone and build TaskBar from the AUR:    
+or clone and build TaskBar from the [AUR] (https://wiki.archlinux.org/index.php/AUR):    
 _Terminal_:    
 `git clone https://aur.archlinux.org/gnome-shell-extension-taskbar.git "$HOME/builds/gnome-shell-extension-taskbar/"`     
 `cd "$HOME/builds/gnome-shell-extension-taskbar/" && makepkg -s`    
@@ -118,7 +118,7 @@ _Add TaskBar to the list (Example)_:
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
 ##### Update:    
-With yaourt you can update your system including AUR packages:    
+With [yaourt] (https://wiki.archlinux.org/index.php/Yaourt) you can update your system including AUR packages:    
 _Terminal_:    
 `yaourt -Syua`    
     
@@ -137,7 +137,7 @@ _or via Terminal_:
 [Top](#install-taskbar)    
 ***    
     
-### Debian / Ubuntu Launchpad PPA Repository    
+### [Debian / Ubuntu Launchpad PPA Repository] (https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
 ##### Version 43 + New commits
 0. For Debian Jessy:     
 _Terminal_:    
