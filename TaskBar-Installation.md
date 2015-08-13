@@ -106,8 +106,8 @@ _Terminal_:
 `sudo pacman -U gnome-shell-extension-taskbar-*-any.pkg.tar.xz`    
 `rm "$HOME/builds/taskbar.tar.gz"`
     
-2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ]    
-_Or via Terminal_:    
+2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
+_or via Terminal_:    
 `gnome-shell --replace &`    
     
 3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
