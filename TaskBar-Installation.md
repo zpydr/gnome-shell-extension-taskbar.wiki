@@ -99,7 +99,7 @@ _or via Terminal_:
 1. Either use yaourt    
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
-or download and install TaskBar from the AUR:    
+or clone and build TaskBar from the AUR:    
 _Terminal_:    
 `git clone https://aur.archlinux.org/gnome-shell-extension-taskbar.git "$HOME/builds/gnome-shell-extension-taskbar/"`     
 `cd "$HOME/builds/gnome-shell-extension-taskbar/" && makepkg -s`    
@@ -116,6 +116,11 @@ _List the enabled extensions_:
 `gsettings get org.gnome.shell enabled-extensions`    
 _Add TaskBar to the list (Example)_:    
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+    
+##### Update:    
+With yaourt you can update your system including AUR packages:    
+_Terminal_:    
+`yaourt -Syua`    
     
 ##### Uninstall:    
 _Terminal_:       
@@ -143,7 +148,7 @@ _Terminal_:
 `sudo add-apt-repository ppa:zpydr/gnome-shell-extension-taskbar`    
 
 2. For Debian only:    
-Edit the source list file (Example: Debian Wheezy):    
+Edit the sources list file (Example: Debian Wheezy):    
 _Terminal_:    
 `sudo gedit /etc/apt/sources.list.d/zpydr-gnome-shell-extension-taskbar-wheezy.list`    
 In deb and deb-src: Replace "trusty" with the Debian release code name: wheezy    
@@ -165,6 +170,12 @@ _List the enabled extensions_:
 _Add TaskBar to the list (Example)_:    
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
+##### Update:    
+Updating your system will include the Launchpad repository:    
+_Terminal_:    
+`sudo apt-get update`    
+`sudo apt-get upgrade`    
+        
 ##### Uninstall:    
 _Terminal_:    
 `sudo apt-get remove gnome-shell-extension-taskbar`    
