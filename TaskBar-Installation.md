@@ -9,7 +9,7 @@
 ***    
     
 ### [GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/)    
-##### Version 43    
+##### Version 44    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to activate/deactivate TaskBar.    
     
 ##### Uninstall    
@@ -19,10 +19,10 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### [GNOME Shell Extensions Website Alternative] (https://extensions.gnome.org/extension/584/taskbar/)    
-##### Version 43    
-1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859) or [https://extensions.gnome.org/review/download/4859.shell-extension.zip](https://extensions.gnome.org/review/download/4859.shell-extension.zip).   
+##### Version 44    
+1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=5304](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=5304) or [https://extensions.gnome.org/review/download/5304.shell-extension.zip](https://extensions.gnome.org/review/download/5304.shell-extension.zip).   
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
-`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=4859"`    
+`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=5304"`    
 
 2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
@@ -57,7 +57,7 @@ _or via Terminal_:
 ***    
     
 ### [GitHub Repository] (https://github.com/zpydr/gnome-shell-extension-taskbar/)    
-##### Version 43 + New commits    
+##### Version 44 + New commits    
 1. Clone the repository once with [git] (https://help.github.com/articles/fork-a-repo/).    
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
@@ -95,7 +95,7 @@ _or via Terminal_:
 ***    
     
 ### [Arch Linux User Repository (AUR)] (https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
-##### Version 43 + New commits    
+##### Version 44 + New commits    
 1. Either use [yaourt] (https://wiki.archlinux.org/index.php/Yaourt),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
@@ -138,7 +138,7 @@ _or via Terminal_:
 ***    
     
 ### [Debian / Ubuntu Launchpad PPA Repository] (https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
-##### Version 43 + New commits
+##### Version 44 + New commits
 0. Debian Jessy: Install the software-properties-common package.     
 _Terminal_:    
 `sudo apt-get install software-properties-common`    
