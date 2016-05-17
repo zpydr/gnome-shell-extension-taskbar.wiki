@@ -97,7 +97,7 @@ _or via Terminal_:
     
 ### [Arch Linux User Repository (AUR)] (https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
 ##### Version 52    
-1. Either use [yaourt] (https://wiki.archlinux.org/index.php/Yaourt),     
+1. Either use [yaourt] (https://archlinux.fr/yaourt-en),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
 or clone with [git] (https://wiki.archlinux.org/index.php/Git) and build TaskBar from the [AUR] (https://wiki.archlinux.org/index.php/AUR).    
@@ -119,7 +119,7 @@ _Add TaskBar to the list (Example)_.
 `gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
     
 ##### Update    
-With [yaourt] (https://wiki.archlinux.org/index.php/Yaourt) you can update your system including [AUR packages] (https://aur.archlinux.org/packages/).    
+With [yaourt] (https://archlinux.fr/yaourt-en) you can update your system including [AUR packages] (https://aur.archlinux.org/packages/).    
 _Terminal_:    
 `yaourt -Syua`    
     
