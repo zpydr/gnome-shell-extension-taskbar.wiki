@@ -96,7 +96,7 @@ _or via Terminal_:
 ***    
     
 ### [Arch Linux User Repository (AUR)] (https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
-##### Version 52    
+##### Version 53    
 1. Either use [yaourt] (https://archlinux.fr/yaourt-en),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
