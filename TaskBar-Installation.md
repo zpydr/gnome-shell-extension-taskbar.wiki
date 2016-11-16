@@ -33,9 +33,9 @@ _Or for systemwide use_:
 `sudo mkdir -p /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
 `sudo unzip /tmp/taskbar.zip -d /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
     
-3. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+3. Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 4. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -50,9 +50,9 @@ _Terminal_:
 _Or systemwide_:   
 `sudo rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
     
-Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -65,9 +65,9 @@ _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:
 _Or for systemwide use_:    
 `sudo git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
     
-2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+2. Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -88,9 +88,9 @@ _Terminal_:
 _Or systemwide_:   
 `sudo rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
     
-Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -107,9 +107,9 @@ _Terminal_:
 `sudo pacman -U gnome-shell-extension-taskbar-*-any.pkg.tar.xz`    
 `rm "$HOME/builds/taskbar.tar.gz"`
     
-2. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+2. Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -131,9 +131,9 @@ _Or_:
 `sudo pacman -Rs gnome-shell-extension-taskbar`    
 `rm -rf "$HOME/builds/gnome-shell-extension-taskbar/"`    
     
-Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -159,9 +159,9 @@ _Terminal_:
 `sudo apt-get update`    
 `sudo apt-get install gnome-shell-extension-taskbar`    
     
-4. Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+4. Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 5. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -182,9 +182,9 @@ _Terminal_:
 `sudo add-apt-repository --remove ppa:zpydr/gnome-shell-extension-taskbar`    
 `sudo apt-get update`    
     
-Restart GNOME Shell: [ Alt ]-[ F2 ] + [ r ],    
-_or via Terminal_:    
-`gnome-shell --replace &`    
+Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
