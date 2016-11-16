@@ -18,7 +18,8 @@ Wayland: Make sure to save your work, then log out and log back in.
       
 ***      
       
-**Reset all Settings** at the About Tab.      
+**Reset all Settings** at the About Tab. This will run a shell command:    
+`dconf reset -f /org/gnome/shell/extensions/TaskBar/`      
       
 ***      
       
