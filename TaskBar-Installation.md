@@ -43,6 +43,7 @@ _Or Systemwide_:
     
 ### [GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Install TaskBar Version 52    
+This installs TaskBar for the local user.    
 Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to enable/disable TaskBar.    
     
