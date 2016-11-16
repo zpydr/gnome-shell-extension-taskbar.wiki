@@ -1,3 +1,14 @@
+### TaskBar Settings
+[TaskBar Settings Overview Tab](#taskbar-settings-overview-tab)      
+[TaskBar Settings Panels Tab](#taskbar-settings-panels-tab)      
+[TaskBar Settings Tasks (I) Tab](#taskbar-settings-tasks-i-tab)      
+[TaskBar Settings Tasks (II) Tab](#taskbar-settings-tasks-ii-tab)      
+[TaskBar Settings Tasks (III) Tab](#taskbar-settings-tasks-iii-tab)      
+[TaskBar Settings Buttons Tab](#taskbar-settings-buttons-tab)      
+[TaskBar Settings Separators Tab](#taskbar-settings-separators-tab)      
+[TaskBar Settings Preview Tab](#taskbar-settings-preview-tab)      
+[TaskBar Settings Misc Tab](#taskbar-settings-misc-tab)      
+
 ### TaskBar Settings Overview Tab      
 ![TaskBar Settings Overview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
       
