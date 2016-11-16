@@ -23,13 +23,13 @@ Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-
 ![TaskBar Settings Overview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
       
 **Tasks** [Default: ON]      
-Show Tasks.      
+Description.      
       
 **Desktop Button** [Default: ON]      
-Show Desktop Button.      
+Description.      
       
 **Workspace Button** [Default: ON]      
-Show Workspace Button.      
+Description.      
       
 [Top](#taskbar-settings)      
 ***      
