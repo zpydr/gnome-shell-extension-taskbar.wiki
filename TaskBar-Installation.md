@@ -23,7 +23,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ##### Version 53    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403) or [https://extensions.gnome.org/review/download/6403.shell-extension.zip](https://extensions.gnome.org/review/download/6403.shell-extension.zip).   
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
-`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403"`    
+`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/review/download/6403.shell-extension.zip"`    
 
 2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
