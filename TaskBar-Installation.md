@@ -1,4 +1,4 @@
-### TaskBar Installation    
+### Installation Paths    
     
 ##### There are two possible file system paths where the TaskBar folder can be installed. Please make sure to only use one of them for TaskBar, do not use both file system paths at the same time. The TaskBar folder must be named **TaskBar@zpydr**. This is case-sensitive.    
     
