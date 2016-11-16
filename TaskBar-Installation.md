@@ -7,7 +7,7 @@
 _For the local user_:    
 $HOME/.local/share/gnome-shell/extensions/**TaskBar@zpydr**    
     
-_or Systemwide_:    
+_Or Systemwide_:    
 /usr/share/gnome-shell/extensions/**TaskBar@zpydr**    
     
 ***    
