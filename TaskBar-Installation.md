@@ -1,5 +1,36 @@
-### Install TaskBar     
-     
+### TaskBar Installation    
+    
+##### There are two possible file system paths where the TaskBar folder can be installed. Please make sure to only use one of them for TaskBar, do not use both file system paths at the same time. The TaskBar folder must be named **TaskBar@zpydr**. This is case-sensitive.    
+    
+_For the local user_:    
+$HOME/.local/share/gnome-shell/extensions/**TaskBar@zpydr**    
+    
+_or Systemwide_:    
+/usr/share/gnome-shell/extensions/**TaskBar@zpydr**    
+    
+***    
+    
+### Tree    
+    
+**TaskBar@zpydr**    
+├── images/    
+├── locale/    
+├── schemas/    
+├── extension.js    
+├── lib.js    
+├── LICENSE    
+├── metadata.json    
+├── prefs.js    
+├── README    
+├── README.md    
+├── stylesheet.css    
+├── TaskBar.pot    
+└── windows.js    
+         
+***    
+    
+### Installation Sources    
+    
 [GNOME Shell Extensions Website](#gnome-shell-extensions-website)    
 [GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative)    
 [GitHub Repository](#github-repository)    
