@@ -35,7 +35,7 @@ _Or for systemwide use_:
     
 3. Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 4. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -52,7 +52,7 @@ _Or systemwide_:
     
 Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -67,7 +67,7 @@ _Or for systemwide use_:
     
 2. Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -90,7 +90,7 @@ _Or systemwide_:
     
 Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -109,7 +109,7 @@ _Terminal_:
     
 2. Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -133,7 +133,7 @@ _Or_:
     
 Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
@@ -161,7 +161,7 @@ _Terminal_:
     
 4. Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 5. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
 _or via Terminal_:    
@@ -184,7 +184,7 @@ _Terminal_:
     
 Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
-Wayland: Log out and log back in.    
+Wayland: Make sure to save your work, then log out and log back in.    
     
 [Top](#install-taskbar)    
 ***    
