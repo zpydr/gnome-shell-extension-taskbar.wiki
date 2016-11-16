@@ -10,8 +10,10 @@
 [Preview Tab](#taskbar-settings-preview-tab)      
 [Misc Tab](#taskbar-settings-misc-tab)      
       
+**Reset all Settings** at the About Tab.      
+      
 **Access the TaskBar Settings window:**      
-Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the TaskBar Settings Buttons Tab).      
+Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the Buttons Tab).      
       
 **or** Open a [Terminal] (https://help.ubuntu.com/community/UsingTheTerminal) and paste:      
 `gnome-shell-extension-prefs TaskBar@zpydr`      
