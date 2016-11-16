@@ -10,11 +10,17 @@
 [Preview Tab](#taskbar-settings-preview-tab)      
 [Misc Tab](#taskbar-settings-misc-tab)      
       
+***      
+      
 **Please restart GNOME Shell after making extensive changes to the TaskBar settings:**      
 X11: [Alt ]-[ F2 ] + [ r ].      
 Wayland: Log out and log back in.      
       
+***      
+      
 **Reset all Settings** at the About Tab.      
+      
+***      
       
 **Access the TaskBar Settings window:**      
 Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the Buttons Tab).      
