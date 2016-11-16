@@ -171,6 +171,30 @@ Description.
 ### TaskBar Settings Buttons Tab      
 ![TaskBar Settings Buttons Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_buttons.png)      
       
+**Desktop Button Right Click opens Preferences (this)** Default: ON      
+Description.      
+      
+**Desktop Button Icon**      
+Description.      
+      
+**Workspace Button Index** Default: Index      
+Description.      
+      
+**Scroll Workspaces** Default: OFF      
+Description.      
+      
+**Workspace Button Color** Default: OFF      
+Description.      
+      
+**Adjust Workspace Button Width** Default: 0 (px)      
+Description.      
+      
+**Appview Button Left & Right Click Toggle** Default: L Appview R Overview      
+Description.      
+      
+**Appview Button Icon**      
+Description.      
+      
 [Top](#taskbar-settings)      
 ***      
       
