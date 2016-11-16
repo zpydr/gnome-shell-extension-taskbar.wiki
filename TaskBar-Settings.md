@@ -10,10 +10,12 @@
 [Preview Tab](#taskbar-settings-preview-tab)      
 [Misc Tab](#taskbar-settings-misc-tab)      
       
-How to access the TaskBar Settings Window:      
-1) Right-click the TaskBar Desktop Button (This can be turned off at the TaskBar Settings Buttons Tab).      
-2) Open Tweak Tool, click on Extensions in the sidebar and click the gearwheel button next to TaskBar.      
-3) Visit [TaskBar at the GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/) and click the gearwheel button next to the ON/OFF button. Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.      
+**Access the TaskBar Settings window:**      
+Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned off at the TaskBar Settings Buttons Tab).      
+      
+**or** Open [GNOME Tweak Tool] (https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings), click on Extensions in the sidebar and click the gearwheel button next to TaskBar. gnome-tweak-tool might not be pre-installed on your OS.      
+      
+**or** Visit [TaskBar at the GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/) and click the tools button next to the ON/OFF button. Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.      
       
 ***      
       
