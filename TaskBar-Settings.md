@@ -14,6 +14,12 @@
 ### TaskBar Settings Overview Tab      
 ![TaskBar Settings Overview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
       
+**Tasks** [Default: ON] - Show Tasks.      
+      
+**Desktop Button** [Default: ON] - Show Desktop Button.      
+      
+**Workspace Button** [Default: ON] - Show Workspace Button.      
+      
 [Top](#taskbar-settings)      
 ***      
       
