@@ -10,6 +10,10 @@
 [Preview Tab](#taskbar-settings-preview-tab)      
 [Misc Tab](#taskbar-settings-misc-tab)      
       
+**Please restart GNOME Shell after making extensive changes to the TaskBar settings:**      
+X11: [Alt ]-[ F2 ] + [ r ].      
+Wayland: Log out and log back in.      
+      
 **Reset all Settings** at the About Tab.      
       
 **Access the TaskBar Settings window:**      
