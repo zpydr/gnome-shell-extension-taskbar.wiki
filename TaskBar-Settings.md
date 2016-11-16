@@ -1,4 +1,5 @@
-### TaskBar Settings
+### TaskBar Settings      
+      
 [Overview Tab](#taskbar-settings-overview-tab)      
 [Panels Tab](#taskbar-settings-panels-tab)      
 [Tasks (I) Tab](#taskbar-settings-tasks-i-tab)      
@@ -8,6 +9,11 @@
 [Separators Tab](#taskbar-settings-separators-tab)      
 [Preview Tab](#taskbar-settings-preview-tab)      
 [Misc Tab](#taskbar-settings-misc-tab)      
+      
+How to access the TaskBar Settings Window:      
+1) Right-click the TaskBar Desktop Button (This can be turned off at the TaskBar Settings Buttons Tab).      
+2) Open Tweak Tool, click on Extensions in the sidebar and click the gearwheel button next to TaskBar.      
+3) Visit [TaskBar at the GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/) and click the gearwheel button next to the ON/OFF button. Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.      
       
 ***      
       
