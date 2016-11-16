@@ -2,7 +2,7 @@
     
 ### Installation Paths    
     
-##### There are two possible file system paths where the TaskBar folder can be installed, one path for the local user and one path for systemwide use. Please make sure to only use one of the paths for TaskBar. The TaskBar folder must be named **TaskBar@zpydr**. This is case-sensitive.    
+##### There are two possible file system paths where the TaskBar folder can be installed, one path for the local user and one path for systemwide use. Please make sure to only use one of the paths for TaskBar. The TaskBar folder must be named **TaskBar@zpydr**, this is case-sensitive.    
     
 _For the local user_:    
 $HOME/.local/share/gnome-shell/extensions/**TaskBar@zpydr/**    
