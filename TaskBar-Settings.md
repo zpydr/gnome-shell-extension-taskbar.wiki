@@ -14,7 +14,7 @@
       
 **Please restart GNOME Shell after making extensive changes to the TaskBar settings:**      
 X11: [Alt ]-[ F2 ] + [ r ].      
-Wayland: Log out and log back in.      
+Wayland: Make sure to save your work, then log out and log back in.      
       
 ***      
       
