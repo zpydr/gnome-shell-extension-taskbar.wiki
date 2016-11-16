@@ -8,7 +8,9 @@
 [TaskBar Settings Separators Tab](#taskbar-settings-separators-tab)      
 [TaskBar Settings Preview Tab](#taskbar-settings-preview-tab)      
 [TaskBar Settings Misc Tab](#taskbar-settings-misc-tab)      
-
+      
+***      
+      
 ### TaskBar Settings Overview Tab      
 ![TaskBar Settings Overview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
       
