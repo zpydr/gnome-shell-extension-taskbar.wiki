@@ -21,7 +21,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
     
 ### [GNOME Shell Extensions Website Alternative] (https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Version 53    
-1. Download the TaskBar zip file from [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403) or [https://extensions.gnome.org/review/download/6403.shell-extension.zip](https://extensions.gnome.org/review/download/6403.shell-extension.zip).   
+1. Download the TaskBar zip file from [https://extensions.gnome.org/review/download/6403.shell-extension.zip](https://extensions.gnome.org/review/download/6403.shell-extension.zip) or [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403).   
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/review/download/6403.shell-extension.zip"`    
 
