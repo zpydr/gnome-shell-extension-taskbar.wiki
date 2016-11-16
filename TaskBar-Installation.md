@@ -9,7 +9,7 @@
 ***    
     
 ### [GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/)    
-##### Version 53    
+##### Install TaskBar Version 52    
 Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.    
 Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) and click the On/Off button on the top left side to install TaskBar. Once installed you can use the On/Off button to enable/disable TaskBar.    
     
@@ -20,7 +20,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### [GNOME Shell Extensions Website Alternative] (https://extensions.gnome.org/extension/584/taskbar/)    
-##### Version 53    
+##### Install TaskBar Version 53    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/review/download/6403.shell-extension.zip](https://extensions.gnome.org/review/download/6403.shell-extension.zip) or [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6403).   
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/review/download/6403.shell-extension.zip"`    
@@ -58,7 +58,7 @@ _or via Terminal_:
 ***    
     
 ### [GitHub Repository] (https://github.com/zpydr/gnome-shell-extension-taskbar/)    
-##### Version 53 + New commits    
+##### Install TaskBar Version 53 + New commits    
 1. Clone the repository once with [git] (https://help.github.com/articles/fork-a-repo/).    
 _[Terminal] (https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
@@ -96,7 +96,7 @@ _or via Terminal_:
 ***    
     
 ### [Arch Linux User Repository (AUR)] (https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
-##### Version 53    
+##### Install TaskBar Version 53    
 1. Either use [yaourt] (https://archlinux.fr/yaourt-en),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
@@ -139,7 +139,7 @@ _or via Terminal_:
 ***    
     
 ### [Debian / Ubuntu Launchpad PPA Repository] (https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
-##### Version 53
+##### Install TaskBar Version 53
 0. Debian Jessy: Install the software-properties-common package.     
 _Terminal_:    
 `sudo apt-get install software-properties-common`    
