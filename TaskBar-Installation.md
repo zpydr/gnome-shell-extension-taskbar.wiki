@@ -1,4 +1,4 @@
-# TaskBar Installation
+## TaskBar Installation
     
 ### Installation Paths    
     
