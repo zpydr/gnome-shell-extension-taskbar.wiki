@@ -201,6 +201,9 @@ Description.
 ### TaskBar Settings Separators Tab      
 ![TaskBar Settings Separators Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_separators.png)      
       
+**Set the width of Separators to the left and right of TaskBar. This is also available for Tasks Container, Desktop Button, Workspace Button, Appview Button and Favorites** Default: 0 (px)      
+Description.      
+      
 [Top](#taskbar-settings)      
 ***      
       
