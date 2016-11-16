@@ -1,4 +1,4 @@
-### TaskBar Settings      
+## TaskBar Settings      
       
 [Overview Tab](#taskbar-settings-overview-tab)      
 [Panels Tab](#taskbar-settings-panels-tab)      
