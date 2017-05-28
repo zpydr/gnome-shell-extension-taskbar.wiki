@@ -13,7 +13,7 @@
 ***      
       
 **Please restart GNOME Shell after making extensive changes to the TaskBar settings:**      
-X11: [Alt ]-[ F2 ] + [ r ].      
+X11: [ Alt ]-[ F2 ] + [ r ].      
 Wayland: Make sure to save your work, then log out and log back in.      
       
 ***      
@@ -26,12 +26,12 @@ Wayland: Make sure to save your work, then log out and log back in.
 **Access the TaskBar Settings window:**      
 Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the Buttons Tab).      
       
-**or** Open a [Terminal] (https://help.ubuntu.com/community/UsingTheTerminal) and paste:      
+**or** Open a [Terminal](https://help.ubuntu.com/community/UsingTheTerminal) and paste:      
 `gnome-shell-extension-prefs TaskBar@zpydr`      
       
-**or** Open [GNOME Tweak Tool] (https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings), click on Extensions in the sidebar and then click the gearwheel button next to TaskBar. gnome-tweak-tool might not be pre-installed on your OS.      
+**or** Open [GNOME Tweak Tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings), click on Extensions in the sidebar and then click the gearwheel button next to TaskBar. gnome-tweak-tool might not be pre-installed on your OS.      
       
-**or** Visit [TaskBar at the GNOME Shell Extensions Website] (https://extensions.gnome.org/extension/584/taskbar/) and click the tools button next to the ON/OFF button at the top-left. This is also available at your [Installed Extensions](https://extensions.gnome.org/local/) website. Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.      
+**or** Visit [TaskBar at the GNOME Shell Extensions Website](https://extensions.gnome.org/extension/584/taskbar/) and click the tools button next to the ON/OFF button at the top-right. This is also available at your [Installed Extensions](https://extensions.gnome.org/local/) website. Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.      
       
 ***      
       
