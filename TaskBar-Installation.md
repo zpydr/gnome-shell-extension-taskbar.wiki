@@ -18,6 +18,7 @@ _Or Systemwide_:
 ├── images/    
 ├── locale/    
 ├── schemas/    
+├── scripts/    
 ├── extension.js    
 ├── lib.js    
 ├── LICENSE    
@@ -175,11 +176,11 @@ Wayland: Make sure to save your work, then log out and log back in.
 ### [Debian / Ubuntu Launchpad PPA Repository](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
 ##### Install TaskBar Version 53     
      
-Starting with Debian Stretch (9) and Ubuntu Yakkety (16.10), TaskBar can be installed without adding a repository:     
+Starting with Debian Stretch (9) and Ubuntu Yakkety (16.10), TaskBar can be installed without adding a repository. This might not be the latest available version.     
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `sudo apt install gnome-shell-extension-taskbar`    
-     
-     
+         
+         
 To add the Launchpad PPA Repository:     
      
 0. Debian Jessy: Install the software-properties-common package.     
