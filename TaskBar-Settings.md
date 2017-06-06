@@ -82,7 +82,7 @@ When hovering, a preview including the application name and description will app
 'Favorites' can be added, removed and re-ordered via the Overview and Dash.                   
       
 **Align** (Tasks, Desktop Button, Workspace Button, Appview Button, Favorites)      
-Choose one TaskBar component from the drop-down menu.      
+Choose one TaskBar component to re-order from the drop-down menu.      
 Clicking '<' or '>' moves the selection to the left or right within the TaskBar container, swapping places with the other components.
       
 **Top Panel** Default: ON      
