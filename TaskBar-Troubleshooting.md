@@ -7,10 +7,10 @@
 * GNOME Shell Version    
 * Operating System and Version          
 * Issue: Please provide as much detailed information as possible:       
-Steps to reproduce the issue?         
-Performed troubleshooting steps?        
-Exact error messages?      
-Screen shots?        
+Steps to reproduce the issue         
+Performed troubleshooting steps        
+Error messages      
+Screen shots        
                 
 **Advised Troubleshooting steps:**            
 * Disable and re-enable TaskBar with 'GNOME Tweak Tool'.        
