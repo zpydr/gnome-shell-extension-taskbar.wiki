@@ -53,7 +53,7 @@ The buttons show icons of the respective applications.
 Clicking buttons will activate, minimize or close windows.             
 A right click will open the application menu (for GNOME applications; 'Quit' only, for other applications) and when grouped by application, also show a list of grouped windows to choose from.             
 When hovering, a preview including the application name, window title and a small picture of the window will appear. This can be set at the 'Preview' tab.             
-Label can be added to the icons, showing the application name or window title. Various settings can be found at the 'Tasks (I-III)' tabs.             
+Label can be added to the icons, showing the application name or window title. There are various settings to be found at the 'Tasks (I-III)' tabs.             
       
 **Desktop Button** Default: ON      
 Adds a 'Desktop Button' to the TaskBar container on the top panel.          
