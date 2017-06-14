@@ -52,7 +52,7 @@ Adds buttons, one for each window ('Task'), to the TaskBar container on the top 
 The buttons show icons of the respective applications.         
 Clicking buttons will activate, minimize or close windows.             
 A right click will open the application menu (for GNOME applications; 'Quit' only, for other applications) and when grouped by application, also show a list of grouped windows to choose from.             
-When hovering, a preview including the application name, window title and a small picture of the window will appear. This can be set at the 'Preview' tab.             
+When hovering, a preview including the application name, window title and a small live screen of the window will appear. This can be set at the 'Preview' tab.             
 Label can be added to the icons, showing the application name or window title. There are various settings to be found at the 'Tasks (I-III)' tabs.             
       
 **Desktop Button** Default: ON      
@@ -79,7 +79,7 @@ Adds buttons, one for each 'Favorite' application, to the TaskBar container on t
 The buttons show icons of the respective applications.         
 Clicking the buttons will open the applications.      
 When hovering, a preview including the application name and description will appear. This can be set at the 'Preview' tab.             
-'Favorites' can be added, removed and re-ordered via the Overview and Dash.                   
+'Favorites' can be added, removed and re-ordered via the GNOME Desktop Overview and Dash.                   
       
 **Align** (Tasks, Desktop Button, Workspace Button, Appview Button, Favorites)      
 Choose one TaskBar component to re-order from the drop-down menu.      
