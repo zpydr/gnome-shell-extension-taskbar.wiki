@@ -55,10 +55,10 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### [GNOME Shell Extensions Website Alternative](https://extensions.gnome.org/extension/584/taskbar/)    
-##### Install TaskBar Version 55    
-1. Download the TaskBar zip file from [https://extensions.gnome.org/review/download/6728.shell-extension.zip](https://extensions.gnome.org/review/download/6728.shell-extension.zip) or [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6728](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=6728).   
+##### Install TaskBar Version 56    
+1. Download the TaskBar zip file from [https://extensions.gnome.org/review/download/7000.shell-extension.zip](https://extensions.gnome.org/review/download/7000.shell-extension.zip) or [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=7000](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=7000).   
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
-`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/review/download/6728.shell-extension.zip"`    
+`wget -O /tmp/taskbar.zip "https://extensions.gnome.org/review/download/7000.shell-extension.zip"`    
 
 2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
 _Terminal_:    
@@ -93,7 +93,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 ***    
     
 ### [GitHub Repository](https://github.com/zpydr/gnome-shell-extension-taskbar/)    
-##### Install TaskBar Version 55 + New commits    
+##### Install TaskBar Version 56 + New commits    
 1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://github.com/zpydr/gnome-shell-extension-taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
