@@ -131,7 +131,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 ***    
     
 ### [Arch Linux User Repository (AUR)](https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
-##### Install TaskBar Version 55    
+##### Install TaskBar Version 56    
 1. Either use [yaourt](https://archlinux.fr/yaourt-en),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
@@ -174,7 +174,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 ***    
     
 ### [Debian / Ubuntu Launchpad PPA Repository](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
-##### Install TaskBar Version 53     
+##### Install TaskBar Version 56     
      
 Starting with Debian Stretch (9) and Ubuntu Yakkety (16.10), TaskBar can be installed without adding a repository. This might not be the latest available version.     
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
