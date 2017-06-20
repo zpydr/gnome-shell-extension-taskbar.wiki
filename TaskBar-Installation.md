@@ -157,11 +157,11 @@ _Add TaskBar to the list (Example)_.
 With [yaourt](https://archlinux.fr/yaourt-en) you can update your system including [AUR packages](https://aur.archlinux.org/packages/).    
 _Terminal_:    
 `yaourt -Syua`    
-_or_          
+_Or:_          
 `sudo git --git-dir=/usr/share/gnome-shell/extensions/TaskBar@zpydr/.git --work-tree=/usr/share/gnome-shell/extensions/TaskBar@zpydr/ pull`           
-and restart GNOME Shell          
+and restart GNOME Shell.          
                       
-##### Uninstall    
+##### Uninstall      
 _Terminal_:       
 `yaourt -Rs gnome-shell-extension-taskbar`   
 `rm -rf "$HOME/builds/gnome-shell-extension-taskbar/"`    
