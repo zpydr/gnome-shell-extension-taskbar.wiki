@@ -44,7 +44,7 @@ The TaskBar version can be found at the 'About' tab in the TaskBar preferences w
 Remove:            
 `rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`           
 and       
-`/usr/share/gnome-shell/extensions/TaskBar@zpydr/`                
+`sudo rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr/`                
 to make sure it is completely removed.             
 Re-install:                     
 [TaskBar Installation Wiki](https://github.com/zpydr/gnome-shell-extension-taskbar/wiki/TaskBar-Installation)        
