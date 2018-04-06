@@ -89,7 +89,7 @@ Restart GNOME Shell:
 X11: [ Alt ]-[ F2 ] + [ r ],    
 Wayland: Make sure to save your work, then log out and log back in.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
 ***    
     
 ### [GitHub Repository](https://github.com/zpydr/gnome-shell-extension-taskbar/)    
@@ -127,7 +127,7 @@ Restart GNOME Shell:
 X11: [ Alt ]-[ F2 ] + [ r ],    
 Wayland: Make sure to save your work, then log out and log back in.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
 ***    
     
 ### [Arch Linux User Repository (AUR)](https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
@@ -169,7 +169,7 @@ _Or_:
     
 Restart GNOME Shell.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
 ***    
     
 ### [Debian / Ubuntu Launchpad PPA Repository](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
@@ -228,7 +228,7 @@ Restart GNOME Shell:
 X11: [ Alt ]-[ F2 ] + [ r ],    
 Wayland: Make sure to save your work, then log out and log back in.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
 ***    
         
 ### [Savannah Repository](https://savannah.nongnu.org/projects/taskbar/)    
@@ -266,5 +266,5 @@ Restart GNOME Shell:
 X11: [ Alt ]-[ F2 ] + [ r ],    
 Wayland: Make sure to save your work, then log out and log back in.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
     
