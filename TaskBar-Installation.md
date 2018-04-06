@@ -51,7 +51,7 @@ Visit [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.g
 ##### Uninstall    
 Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/) to see your installed extensions. Click the red uninstall (X) button next to TaskBar.    
     
-[Top](#install-taskbar)    
+[Top](#taskbar-installation)    
 ***    
     
 ### [GNOME Shell Extensions Website Alternative](https://extensions.gnome.org/extension/584/taskbar/)    
