@@ -173,7 +173,7 @@ Restart GNOME Shell.
 ***    
     
 ### [Debian / Ubuntu Launchpad PPA Repository](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
-##### Install TaskBar Version 56     
+##### Install TaskBar Version 57     
      
 Starting with Debian Stretch (9) and Ubuntu Yakkety (16.10), TaskBar can be installed without adding a repository. This might not be the latest available version.     
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
