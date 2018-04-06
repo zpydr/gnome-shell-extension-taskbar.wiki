@@ -131,7 +131,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 ***    
     
 ### [Arch Linux User Repository (AUR)](https://aur.archlinux.org/packages/gnome-shell-extension-taskbar/)     
-##### Install TaskBar Version 56    
+##### Install TaskBar Version 57    
 1. Either use [yaourt](https://archlinux.fr/yaourt-en),     
 _Terminal_:    
 `yaourt -Sa gnome-shell-extension-taskbar`    
