@@ -34,15 +34,16 @@ _Or Systemwide_:
     
 ### Installation Sources    
     
-[GNOME Shell Extensions Website](#gnome-shell-extensions-website)    
-[GNOME Shell Extensions Website Alternative](#gnome-shell-extensions-website-alternative)    
-[GitHub Repository](#github-repository)    
-[Savannah Repository](#savannah-repository)        
+[GNOME Shell Extensions](#gnome-shell-extensions)    
+[GNOME Shell Extensions Alternative](#gnome-shell-extensions-alternative)    
+[GitHub](#github)    
+[Savannah](#savannah)        
 [Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur)    
-[Debian / Ubuntu Launchpad PPA Repository](#debian--ubuntu-launchpad-ppa-repository)    
+[Debian / Ubuntu Launchpad PPA](#debian--ubuntu-launchpad-ppa)    
+[Sourceforge](#sourceforge)    
 ***    
     
-### [GNOME Shell Extensions Website](https://extensions.gnome.org/extension/584/taskbar/)    
+### [GNOME Shell Extensions](https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Install TaskBar Version 56    
 This installs TaskBar for the local user.    
 Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.    
@@ -54,7 +55,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 [Top](#taskbar-installation)    
 ***    
     
-### [GNOME Shell Extensions Website Alternative](https://extensions.gnome.org/extension/584/taskbar/)    
+### [GNOME Shell Extensions Alternative](https://extensions.gnome.org/extension/584/taskbar/)    
 ##### Install TaskBar Version 57    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/review/download/8043.shell-extension.zip](https://extensions.gnome.org/review/download/8043.shell-extension.zip) or [https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=8043](https://extensions.gnome.org/download-extension/taskbar@zpydr.shell-extension.zip?version_tag=8043).   
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
@@ -92,7 +93,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 [Top](#taskbar-installation)    
 ***    
     
-### [GitHub Repository](https://github.com/zpydr/gnome-shell-extension-taskbar/)    
+### [GitHub](https://github.com/zpydr/gnome-shell-extension-taskbar/)    
 ##### Install TaskBar Version 57 + New commits    
 1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
@@ -130,7 +131,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 [Top](#taskbar-installation)    
 ***    
         
-### [Savannah Repository](https://savannah.nongnu.org/projects/taskbar/)    
+### [Savannah](https://savannah.nongnu.org/projects/taskbar/)    
 ##### Install TaskBar Version 57    
 1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
@@ -210,7 +211,7 @@ Restart GNOME Shell.
 [Top](#taskbar-installation)    
 ***    
     
-### [Debian / Ubuntu Launchpad PPA Repository](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
+### [Debian / Ubuntu Launchpad PPA](https://launchpad.net/~zpydr/+archive/gnome-shell-extension-taskbar/)     
 ##### Install TaskBar Version 57     
      
 Starting with Debian Stretch (9) and Ubuntu Yakkety (16.10), TaskBar can be installed without adding a repository. This might not be the latest available version.     
@@ -261,6 +262,44 @@ _Terminal_:
 `sudo apt remove gnome-shell-extension-taskbar`    
 `sudo add-apt-repository --remove ppa:zpydr/gnome-shell-extension-taskbar`    
 `sudo apt update`    
+    
+Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Make sure to save your work, then log out and log back in.    
+    
+[Top](#taskbar-installation)    
+***    
+    
+### [Sourceforge](https://sourceforge.net/projects/gnome-shell-extension-taskbar/)    
+##### Install TaskBar Version 57    
+1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
+_[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
+`git clone https://git.code.sf.net/p/gnome-shell-extension-taskbar/code "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
+_Or for systemwide use_:    
+`sudo git clone https://git.code.sf.net/p/gnome-shell-extension-taskbar/code /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
+    
+2. Restart GNOME Shell:    
+X11: [ Alt ]-[ F2 ] + [ r ],    
+Wayland: Make sure to save your work, then log out and log back in.    
+    
+3. Enable TaskBar on the extension website [https://extensions.gnome.org/extension/584/taskbar/](https://extensions.gnome.org/extension/584/taskbar/) or with [gnome-tweak-tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings),    
+_or via Terminal_:    
+_List the enabled extensions_.    
+`gsettings get org.gnome.shell enabled-extensions`    
+_Add TaskBar to the list (Example)_.    
+`gsettings set org.gnome.shell enabled-extensions "['netspeed@hedayaty.gmail.com', 'weather-extension@xeked.com', 'TaskBar@zpydr']"`    
+    
+##### Update    
+_Terminal_:    
+`git --git-dir="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/.git" --work-tree="$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/" pull`    
+_Or systemwide_:    
+`sudo git --git-dir=/usr/share/gnome-shell/extensions/TaskBar@zpydr/.git --work-tree=/usr/share/gnome-shell/extensions/TaskBar@zpydr/ pull`    
+
+##### Uninstall    
+_Terminal_:    
+`rm -r "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
+_Or systemwide_:   
+`sudo rm -r /usr/share/gnome-shell/extensions/TaskBar@zpydr/`    
     
 Restart GNOME Shell:    
 X11: [ Alt ]-[ F2 ] + [ r ],    
