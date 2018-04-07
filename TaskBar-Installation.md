@@ -40,7 +40,7 @@ _Or Systemwide_:
 [Savannah](#savannah)        
 [Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur)    
 [Debian / Ubuntu Launchpad PPA](#debian--ubuntu-launchpad-ppa)    
-[Sourceforge](#sourceforge)    
+[SourceForge](#sourceforge)    
 ***    
     
 ### [GNOME Shell Extensions](https://extensions.gnome.org/extension/584/taskbar/)    
@@ -270,7 +270,7 @@ Wayland: Make sure to save your work, then log out and log back in.
 [Top](#taskbar-installation)    
 ***    
     
-### [Sourceforge](https://sourceforge.net/projects/gnome-shell-extension-taskbar/)    
+### [SourceForge](https://sourceforge.net/projects/gnome-shell-extension-taskbar/)    
 ##### Install TaskBar Version 57    
 1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
