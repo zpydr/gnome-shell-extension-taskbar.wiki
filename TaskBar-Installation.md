@@ -133,7 +133,7 @@ Wayland: Make sure to save your work, then log out and log back in.
         
 ### [Savannah](https://savannah.nongnu.org/projects/taskbar/)    
 ##### Install TaskBar Version 57    
-1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
+1. Clone the repository once with [git](https://savannah.nongnu.org/git/?group=taskbar).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://git.savannah.nongnu.org/git/taskbar.git "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
 _Or for systemwide use_:    
@@ -272,7 +272,7 @@ Wayland: Make sure to save your work, then log out and log back in.
     
 ### [SourceForge](https://sourceforge.net/projects/gnome-shell-extension-taskbar/)    
 ##### Install TaskBar Version 57    
-1. Clone the repository once with [git](https://help.github.com/articles/fork-a-repo/).    
+1. Clone the repository once with [git](https://sourceforge.net/p/forge/documentation/Git/).    
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `git clone https://git.code.sf.net/p/gnome-shell-extension-taskbar/code "$HOME/.local/share/gnome-shell/extensions/TaskBar@zpydr/"`    
 _Or for systemwide use_:    
